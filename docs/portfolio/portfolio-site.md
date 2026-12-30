@@ -1,3 +1,7 @@
+---
+date: 2026-08-09
+---
+
 # :material-creation-outline: Portfolio Site
 
 The whole portfolio, the landing page and its discipline hubs (this one included), is the project: designed and built with AI, and a portfolio piece in its own right. I designed and walked Claude through every change, every fix and every iteration. A few prototypes into the project we landed at this current version.

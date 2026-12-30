@@ -1,3 +1,7 @@
+---
+date: 2026-11-22
+---
+
 # :material-mailbox-outline: Claude Mailbox
 
 A postal service for my Claude projects. One project can tap another on the shoulder, hand it a job and get the answer back, without me copying and pasting in between.

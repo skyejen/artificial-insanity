@@ -1,3 +1,7 @@
+---
+date: 2026-09-20
+---
+
 # :material-account-tie-voice-outline: AI Digital Twin
 
 An AI twin that answers questions about my background, sitting on my landing page. Ask it about my QA work, my release ops, or what I'm studying, and it answers from my own public material.

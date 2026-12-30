@@ -1,3 +1,7 @@
+---
+date: 2026-08-08
+---
+
 # :material-graph-outline: The Living Stars - a knowledge-graph star map
 
 <div class="sj-meta" markdown>
