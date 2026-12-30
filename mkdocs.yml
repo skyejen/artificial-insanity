@@ -1,10 +1,10 @@
-site_name: skyejen / ai-engineering
-site_url: https://skyejen.github.io/generalist-tech
+site_name: skyejen / artificial-insanity
+site_url: https://skyejen.github.io/artificial-insanity
 site_description: AI engineering portfolio and write-ups by Jen - agents and AI tools
 site_author: skyejen
 
-repo_name: skyejen/generalist-tech
-repo_url: https://github.com/skyejen/generalist-tech
+repo_name: skyejen/artificial-insanity
+repo_url: https://github.com/skyejen/artificial-insanity
 
 # Local dev server address (so all sites can run side by side)
 dev_addr: 127.0.0.1:8004
@@ -27,8 +27,8 @@ theme:
     - search.suggest
     - content.code.copy
     - toc.follow
-  logo: images/ai-engineering-v1.png
-  favicon: images/ai-engineering-v1.png
+  logo: images/ai-engineering-v1-1.png
+  favicon: images/ai-engineering-v1-1.png
   icon:
     repo: fontawesome/brands/github
 
@@ -63,11 +63,6 @@ extra:
 
 plugins:
   - search
-  # These two pages moved to the Software site (python repo); keep old links working.
-  - redirects:
-      redirect_maps:
-        portfolio/living-stars.md: https://skyejen.github.io/python/portfolio/living-stars/
-        portfolio/portfolio-site.md: https://skyejen.github.io/python/portfolio/portfolio-site/
 
 hooks:
   - hooks/latest_feed.py
@@ -79,6 +74,10 @@ nav:
     - AI & Agents:
       - AI Digital Twin: portfolio/ai-digital-twin.md
       - Claude Mailbox: portfolio/claude-mailbox.md
+  - Learning:
+    - learning/index.md
+    - TryHackMe:
+      - AI Security: https://skyejen.github.io/cybersecurity/learning/tryhackme/ai-security/
 
 # Exclude the sj-theme submodule's own markdown (its README) from the built site.
 # The submodule lives under docs/, but only its extra.css / extra.js are real assets.
