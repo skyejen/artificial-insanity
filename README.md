@@ -1,6 +1,6 @@
 # skyejen / generalist-tech
 
-Generalist tech portfolio: full-stack side projects, tools, and experiments that don't sit neatly in one discipline, most of them built while pairing with AI. Part of [skyejen.github.io](https://skyejen.github.io) and live at **https://skyejen.github.io/**.
+AI engineering portfolio: agents and AI tools I've built end to end. Part of [skyejen.github.io](https://skyejen.github.io) and live at **https://skyejen.github.io/generalist-tech/**.
 
 ## Local development
 
@@ -10,13 +10,13 @@ This site shares a design system with my other repos via the `sj-theme` git subm
 git clone https://github.com/skyejen/generalist-tech.git
 cd generalist-tech
 git submodule update --init            # pull in sj-theme
-pip install "mkdocs-material>=9.7,<10" "pymdown-extensions>=10,<11"
+pip install "mkdocs-material>=9.7,<10" "pymdown-extensions>=10,<11" "mkdocs-redirects>=1.2,<2"
 mkdocs serve                           # http://127.0.0.1:8004
 ```
 
 ## Structure
 
-- `docs/portfolio/` — full-stack builds and write-ups
+- `docs/portfolio/` — AI builds and write-ups
 - `docs/sj-theme/` — shared theme (git submodule)
 - `overrides/` — theme customisations
 

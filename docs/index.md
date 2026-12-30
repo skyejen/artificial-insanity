@@ -2,11 +2,9 @@
 template: home.html
 ---
 
-# :material-toy-brick-outline: Generalist Tech
+# :material-chip: AI Engineering
 
-A home for the things that don't sit neatly in one discipline: full-stack side projects, tools I build for myself, and experiments, most of them built while pairing with AI.
-
-If cybersecurity, Python, and DevOps are the specialisms, this is where the cross-cutting, "I just wanted to build this" work lives.
+The agents and AI tools I build, for myself and for the fun of it, documented from the idea to what I learned.
 
 ---
 
@@ -15,7 +13,7 @@ If cybersecurity, Python, and DevOps are the specialisms, this is where the cros
 <a class="sj-card" href="portfolio/" markdown="span">
 <span class="sj-card-icon">:material-briefcase-variant-outline:</span>
 <span class="sj-card-title">Portfolio</span>
-<span class="sj-card-desc" title="Full-stack side projects and tools, built end to end.">Full-stack side projects and tools, built end to end.</span>
+<span class="sj-card-desc" title="Agents and AI tools, built end to end.">Agents and AI tools, built end to end.</span>
 <span class="sj-card-meta">projects</span>
 </a>
 

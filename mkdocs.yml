@@ -1,6 +1,6 @@
-site_name: skyejen / generalist-tech
+site_name: skyejen / ai-engineering
 site_url: https://skyejen.github.io/generalist-tech
-site_description: Generalist tech portfolio and write-ups by Jen - AI-assisted builds, side projects, and experiments
+site_description: AI engineering portfolio and write-ups by Jen - agents and AI tools
 site_author: skyejen
 
 repo_name: skyejen/generalist-tech
@@ -27,8 +27,8 @@ theme:
     - search.suggest
     - content.code.copy
     - toc.follow
-  logo: images/generalist-v1.png
-  favicon: images/generalist-v1.png
+  logo: images/ai-engineering-v1.png
+  favicon: images/ai-engineering-v1.png
   icon:
     repo: fontawesome/brands/github
 
@@ -63,6 +63,11 @@ extra:
 
 plugins:
   - search
+  # These two pages moved to the Software site (python repo); keep old links working.
+  - redirects:
+      redirect_maps:
+        portfolio/living-stars.md: https://skyejen.github.io/python/portfolio/living-stars/
+        portfolio/portfolio-site.md: https://skyejen.github.io/python/portfolio/portfolio-site/
 
 hooks:
   - hooks/latest_feed.py
@@ -74,10 +79,6 @@ nav:
     - AI & Agents:
       - AI Digital Twin: portfolio/ai-digital-twin.md
       - Claude Mailbox: portfolio/claude-mailbox.md
-    - Full Stack Apps:
-      - The Living Stars (App): portfolio/living-stars.md
-    - Sites:
-      - Portfolio Site: portfolio/portfolio-site.md
 
 # Exclude the sj-theme submodule's own markdown (its README) from the built site.
 # The submodule lives under docs/, but only its extra.css / extra.js are real assets.
