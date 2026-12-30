@@ -1,6 +1,6 @@
 # :material-briefcase-variant-outline: AI Engineering Portfolio
 
-Agents and AI tools I've built end to end, each documented from the idea to what I learned.
+The agents and AI tools I build, for myself and for the fun of it, documented from the idea to what I learned.
 
 ---
 
